@@ -37,6 +37,25 @@ window.SITE = {
      --------------------------------------------------------------------------- */
   publications: [
     {
+      year: 2027,
+      badge: "AAAI",
+      title: "Gaussian Dynamic Attention for Efficient Ligand Binding Site Prediction",
+      authors: "Animesh, Plaban Kumar Bhowmick, Pralay Mitra",
+      venue: "AAAI Conference on Artificial Intelligence (Main Technical Track)",
+      paper: "",
+      arxiv: "https://arxiv.org/abs/2603.19817",   // ← older GDEGAN version; swap when the new one is up
+      openreview: "",
+      code: "",
+      poster: "",
+      bibtex: `@inproceedings{animesh2027gaussian,
+  title     = {Gaussian Dynamic Attention for Efficient Ligand Binding Site Prediction},
+  author    = {Animesh and Plaban Kumar Bhowmick and Pralay Mitra},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}`,
+    },
+
+    {
       year: 2026,
       badge: "LoG",
       title: "EquiSite: Equivariant Graph Neural Networks for End-to-End Prediction of Multiple Ligand Binding Sites",
@@ -101,27 +120,6 @@ window.SITE = {
   year={2026},
   url={https://openreview.net/forum?id=Trc7ZxmNAM}
 }`,
-    },
-
-    {
-      year: 2026,
-      badge: "arXiv",
-      title: "GDEGAN: Gaussian Dynamic Equivariant Graph Attention Network for Ligand Binding Site Prediction",
-      authors: "Animesh, Plaban Kumar Bhowmick, Pralay Mitra",
-      venue: "Preprint",
-      paper: "",
-      arxiv: "https://arxiv.org/abs/2603.19817",
-      openreview: "",
-      code: "",
-      poster: "",
-      bibtex: `@misc{gdegan,
-  title={GDEGAN: Gaussian Dynamic Equivariant Graph Attention Network for Ligand Binding Site Prediction},
-  author={Animesh and Plaban Kumar Bhowmick and Pralay Mitra},
-  year={2026},
-  eprint={2603.19817},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
-  url={https://arxiv.org/abs/2603.19817}}`,
     },
 
     {
@@ -192,6 +190,11 @@ window.SITE = {
      NEWS  (newest first). "year" groups items on news.html.
      --------------------------------------------------------------------------- */
   news: [
+    {
+      date: "Dec 2026",
+      year: 2026,
+      html: `🎉 Our paper <strong>“Gaussian Dynamic Attention for Efficient Ligand Binding Site Prediction”</strong> was accepted at <strong>AAAI 2027</strong> (main technical track).`,
+    },
     {
       date: "Sep 2026",
       year: 2026,
