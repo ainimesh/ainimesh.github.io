@@ -64,8 +64,8 @@ window.SITE = {
       paper: "https://openreview.net/pdf?id=wBMHDA5q2S",
       arxiv: "",
       openreview: "https://openreview.net/forum?id=wBMHDA5q2S",
-      code: "",            // ← add the GitHub link once public
-      poster: "",
+      code: "https://github.com/ainimesh/EquiSite",
+      poster: "assets/papers/EquiSite_Poster.pdf",
       links: [{ label: "Project page", url: "projects/equisite/" }],
       bibtex: `@inproceedings{animesh2026equisite,
   title     = {EquiSite: Equivariant Graph Neural Networks for End-to-End Prediction of Multiple Ligand Binding Sites},
@@ -82,11 +82,11 @@ window.SITE = {
       title: "Equivariant Graph Neural Networks for Protein Interaction Modeling and Structure-Aware Molecular Design",
       authors: "Animesh Animesh",
       venue: "International Joint Conferences on Artificial Intelligence (IJCAI)",
-      paper: "https://doi.org/10.24963/ijcai.2026/938",            // ← add the paper link when available
+      paper: "https://doi.org/10.24963/ijcai.2026/938",
       arxiv: "",
       openreview: "",
       code: "",
-      poster: "",
+      poster: "assets/papers/IJCAI_Poster.pdf",
       bibtex: `@inproceedings{ijcai2026p938,
                 title     = {Equivariant Graph Neural Networks for Protein Interaction Modeling and Structure-Aware Molecular Design},
                 author    = {Animesh, Animesh},
@@ -228,7 +228,7 @@ window.SITE = {
     {
       date: "May 2026",
       year: 2026,
-      html: `🎉 Short paper (Doctoral Consortium) accepted at <strong>IJCAI 2026</strong>.`,
+      html: `🎉 Paper accepted at <strong>IJCAI 2026</strong>, Doctoral Consortium track.`,
     },
     {
       date: "Dec 2025",
