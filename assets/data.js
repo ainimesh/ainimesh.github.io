@@ -198,7 +198,7 @@ window.SITE = {
     {
       date: "Dec 2026",
       year: 2026,
-      html: `🎉 Our paper <strong>“Gaussian Dynamic Attention for Efficient Ligand Binding Site Prediction”</strong> was accepted at <strong>AAAI 2027</strong> (main technical track), Palais des congrès de Montréal, Canada.`,
+      html: `🎉 Our paper <strong>“Gaussian Dynamic Attention for Efficient Ligand Binding Site Prediction”</strong> was accepted at <strong>AAAI 2027</strong> (main technical track), Montréal, Canada.`,
     },
     {
       date: "Sep 2026",
