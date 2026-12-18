@@ -193,6 +193,11 @@ window.SITE = {
     {
       date: "Dec 2026",
       year: 2026,
+      html: `🏆 Accepted to the <strong>AAAI-27 Student Scholarship and Volunteer Program</strong>.`,
+    },
+    {
+      date: "Dec 2026",
+      year: 2026,
       html: `🎉 Our paper <strong>“Gaussian Dynamic Attention for Efficient Ligand Binding Site Prediction”</strong> was accepted at <strong>AAAI 2027</strong> (main technical track).`,
     },
     {
