@@ -136,7 +136,7 @@ window.SITE = {
       arxiv: "https://www.biorxiv.org/content/10.1101/2024.10.06.616807v2",
       openreview: "",
       code: "https://github.com/ainimesh/EQAGNN-PPIS",
-      poster: "",
+      poster: "assets/papers/IEEE_TSIPN_Poster.pdf",
       bibtex: `@ARTICLE{eqagnn_ppis,
   author={Animesh and Suvvada, Rishi and Bhowmick, Plaban Kumar and Mitra, Pralay},
   journal={IEEE Transactions on Signal and Information Processing over Networks},
